@@ -51,3 +51,13 @@ Python · PyQt5 · qfluentwidgets · jdatetime · openpyxl · pystray
 pip install PyQt5 qfluentwidgets jdatetime openpyxl pystray pillow
 python birthday_app_pro3.py
 ```
+
+---
+
+## ⬇️ دانلود نسخه اجرایی ویندوز (بدون نصب)
+
+فایل EXE آماده را از [بخش Releases](https://github.com/MeysamTofiq/birthday-reminder-pro/releases/latest) دانلود کنید — بدون نیاز به نصب پایتون یا هیچ پیش‌نیازی.
+
+## ⬇️ Download the ready-to-run EXE
+
+Grab the standalone Windows executable from [Releases](https://github.com/MeysamTofiq/birthday-reminder-pro/releases/latest) — no Python installation required.
