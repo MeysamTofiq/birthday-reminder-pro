@@ -1,5 +1,13 @@
 # یادآور تولد (Birthday Reminder Pro)
 
+## تصاویر محیط برنامه | Screenshots
+
+نمای واقعی برنامه با نام‌ها و تاریخ‌های نمونه؛ اطلاعات اشخاص واقعی استفاده نشده است.
+
+Actual application UI with synthetic names and dates; no real personal records are shown.
+
+![تقویم و فهرست تولدها — Birthday calendar and list](docs/screenshots/main.png)
+
 ## معرفی (فارسی)
 
 برنامه دسکتاپ ویندوزی که **تولدهای پرسنل و مشتریان** را مدیریت می‌کند — یک فایل **اکسل** حاوی نام و تاریخ تولد به آن می‌دهید و برنامه **سه روز قبل** از هر تولد به شما یادآوری می‌کند (با آیکون کنار ساعت/System Tray).
